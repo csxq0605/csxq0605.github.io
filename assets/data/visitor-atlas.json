@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T22:59:26Z",
+ "updated_at": "2026-12-15T03:56:29Z",
  "period_start": "2026-10-26",
  "unlocated_visits": 0,
  "regions": [
@@ -18,18 +18,18 @@
    "visits": 5
   },
   {
+   "code": "SG",
+   "name": "Singapore",
+   "lat": 1.37,
+   "lng": 103.8,
+   "visits": 4
+  },
+  {
    "code": "US",
    "name": "United States",
    "lat": 38,
    "lng": -97,
    "visits": 4
-  },
-  {
-   "code": "SG",
-   "name": "Singapore",
-   "lat": 1.37,
-   "lng": 103.8,
-   "visits": 2
   },
   {
    "code": "GB",
