@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:03:04Z",
+ "updated_at": "2026-12-16T18:12:09Z",
  "period_start": "2026-10-26",
  "unlocated_visits": 0,
  "regions": [
@@ -8,7 +8,14 @@
    "name": "Taiwan",
    "lat": 23.5,
    "lng": 121,
-   "visits": 21
+   "visits": 22
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "lat": 38,
+   "lng": -97,
+   "visits": 6
   },
   {
    "code": "JP",
@@ -22,13 +29,6 @@
    "name": "Singapore",
    "lat": 1.37,
    "lng": 103.8,
-   "visits": 4
-  },
-  {
-   "code": "US",
-   "name": "United States",
-   "lat": 38,
-   "lng": -97,
    "visits": 4
   },
   {
