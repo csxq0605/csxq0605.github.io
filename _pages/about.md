@@ -10,11 +10,11 @@ redirect_from:
 
 ## About Me {#about-me}
 
-I am **Wangjie Su**, an undergraduate at [Peking University](https://www.pku.edu.cn/) pursuing a B.S. in **Theoretical and Applied Mechanics** and a double degree in **Intelligent Science and Technology**. My main interests are **AI agents** and **LLM post-training**. I’m particularly interested in how agents learn from tool use, failed attempts, and feedback they can verify.
+I am **Wangjie Su**, an undergraduate at [Peking University](https://www.pku.edu.cn/) pursuing a B.S. in **Theoretical and Applied Mechanics** and a double degree in **Intelligent Science and Technology**. My work focuses on **AI agents** and **LLM post-training**.
 
-I built [Nexgent](https://github.com/csxq0605/Nexgent), a desktop agent that coordinates work across parallel threads. It learns from recurring conflicts and missed handoffs by testing one change to the team’s workflow at a time. At Peking University, I used Nexgent throughout the fusion simulation and optimization cycle, from running simulations to checking results and refining the next iteration.
+I’m interested in how agents learn from mistakes over long tasks. When an attempt fails, which steps are worth keeping as training examples, and what feedback helps a model choose a better action next time? I’m especially drawn to robotics and scientific computing, where sensor readings and simulation results can help answer those questions.
 
-I’m **seeking internships** in AI agents and LLM post-training. I’m also interested in opportunities in robotics, embodied AI, and scientific computing.
+I’m **seeking internships** in AI agents, LLM post-training, robotics, and embodied AI.
 
 > 谁终将声震人间，必长久深自缄默；谁终将亮如闪电，必长久如云漂泊。——尼采
 
