@@ -1,7 +1,7 @@
 # Education, newest first. Same timeline style as Experience.
 # expected: true shows the end as "2027 (expected)".
 - role: Exchange Student
-  org: National Taiwan University
+  org: Department of Mechanical Engineering, National Taiwan University
   start: 2026-09-01
   end: 2026-12-01
 - role: Double Degree in **Intelligent Science and Technology**

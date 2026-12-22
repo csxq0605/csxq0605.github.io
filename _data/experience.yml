@@ -22,7 +22,7 @@
     - name: Prof. Yunfeng Liang
     - name: Prof. Songfang Huang
       url: https://www.coe.pku.edu.cn/teaching/all_time/13007.html
-  summary: Built a Nexgent prototype for long-running computational research. It saved task dependencies, intermediate results, and verification records so interrupted runs could resume. In an offline test, the prototype diagnosed a failure, recovered, and passed an independent check on the second attempt.
+  summary: Developed Nexgent and used it to run and monitor fusion simulations, check results, and guide successive optimization rounds. Saved intermediate outputs and verification records so interrupted workflows could resume.
 - role: Undergraduate Researcher
   org: Combustion Laboratory, Peking University
   start: 2025-05-01

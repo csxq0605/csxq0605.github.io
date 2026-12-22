@@ -12,7 +12,7 @@ redirect_from:
 
 I am **Wangjie Su**, an undergraduate at [Peking University](https://www.pku.edu.cn/) pursuing a B.S. in **Theoretical and Applied Mechanics** and a double degree in **Intelligent Science and Technology**. My main interests are **AI agents** and **LLM post-training**. I’m particularly interested in how agents learn from tool use, failed attempts, and feedback they can verify.
 
-I built [Nexgent](https://github.com/csxq0605/Nexgent), a desktop agent that coordinates work across parallel threads. It learns from recurring conflicts and missed handoffs by testing one change to the team’s workflow at a time. At Peking University, I used an earlier prototype to study how computational research tasks can recover from interruptions.
+I built [Nexgent](https://github.com/csxq0605/Nexgent), a desktop agent that coordinates work across parallel threads. It learns from recurring conflicts and missed handoffs by testing one change to the team’s workflow at a time. At Peking University, I used Nexgent throughout the fusion simulation and optimization cycle, from running simulations to checking results and refining the next iteration.
 
 I’m **seeking internships** in AI agents and LLM post-training. I’m also interested in opportunities in robotics, embodied AI, and scientific computing.
 

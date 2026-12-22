@@ -155,7 +155,7 @@ const texts = async (p, sel) => p.locator(sel).allTextContents();
     assert.strictEqual(await p.locator('[data-drawer-title]').textContent(), 'ManySelves');
     assert.match(await p.locator('[data-drawer-body] .project-overview').textContent(), /recoverable local runtime for file-defined agent teams/);
     await p.locator('[data-drawer-close]').click();
-    assert.match(await exp.locator('.tl-summary').nth(2).textContent(), /independent check/);
+    assert.match(await exp.locator('.tl-summary').nth(2).textContent(), /run and monitor fusion simulations/);
     assert.match(await exp.locator('.tl-people').first().textContent(), /^PIs: Prof\. Yunfeng Liang, Prof\. Songfang Huang$/);
     assert.strictEqual(await p.locator('#education + .timeline .tl-item').count(), 3);
     assert.strictEqual(await p.locator('#education + .timeline .is-current').count(), 0);
