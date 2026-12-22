@@ -142,12 +142,12 @@ const texts = async (p, sel) => p.locator(sel).allTextContents();
     const p = await page(browser, 390);
     await p.goto(base + '/#experience', { waitUntil: 'networkidle' });
     const exp = p.locator('#experience + .timeline');
-    assert.strictEqual(await exp.locator('.tl-item').count(), 3);
-    assert.strictEqual(await exp.locator('.tl-item.is-current').count(), 2);
+    assert.strictEqual(await exp.locator('.tl-item').count(), 4);
+    assert.strictEqual(await exp.locator('.tl-item.is-current').count(), 0);
     const visibleDates = await exp.locator('.tl-date').evaluateAll(ps => ps.map(p => { const c = p.cloneNode(true); c.querySelectorAll('.visually-hidden').forEach(n => n.remove()); return c.textContent.replace(/\s+/g, ' ').trim(); }));
-    assert.deepStrictEqual(visibleDates, ['Jun – Sep 2026', 'Mar 2026 – Present', 'May 2025 – Present']);
+    assert.deepStrictEqual(visibleDates, ['Jan – Feb 2027', 'Jun – Sep 2026', 'Mar – Dec 2026', 'May 2025 – Oct 2026']);
     const spokenDates = await exp.locator('.tl-date').evaluateAll(ps => ps.map(p => { const c = p.cloneNode(true); c.querySelectorAll('[aria-hidden]').forEach(n => n.remove()); return c.textContent.replace(/\s+/g, ' ').trim(); }));
-    assert.deepStrictEqual(spokenDates, ['Jun to Sep 2026', 'Mar 2026 to Present', 'May 2025 to Present']);
+    assert.deepStrictEqual(spokenDates, ['Jan to Feb 2027', 'Jun to Sep 2026', 'Mar to Dec 2026', 'May 2025 to Oct 2026']);
     assert.strictEqual(await exp.locator('details.tl-more').count(), 0);
     // The ManySelves link in Experience opens its project card.
     await exp.locator('a[href="/#project-manyselves"]').click();
@@ -155,12 +155,12 @@ const texts = async (p, sel) => p.locator(sel).allTextContents();
     assert.strictEqual(await p.locator('[data-drawer-title]').textContent(), 'ManySelves');
     assert.match(await p.locator('[data-drawer-body] .project-overview').textContent(), /recoverable local runtime for file-defined agent teams/);
     await p.locator('[data-drawer-close]').click();
-    assert.match(await exp.locator('.tl-summary').nth(1).textContent(), /four layers/);
+    assert.match(await exp.locator('.tl-summary').nth(2).textContent(), /independent check/);
     assert.match(await exp.locator('.tl-people').first().textContent(), /^PIs: Prof\. Yunfeng Liang, Prof\. Songfang Huang$/);
-    assert.strictEqual(await p.locator('#education + .timeline .tl-item').count(), 2);
+    assert.strictEqual(await p.locator('#education + .timeline .tl-item').count(), 3);
     assert.strictEqual(await p.locator('#education + .timeline .is-current').count(), 0);
     const eduDates = await p.locator('#education + .timeline .tl-date').evaluateAll(ps => ps.map(p => { const c = p.cloneNode(true); c.querySelectorAll('.visually-hidden').forEach(n => n.remove()); return c.textContent.replace(/\s+/g, ' ').trim(); }));
-    assert.deepStrictEqual(eduDates, ['Sep 2024 – 2027 (expected)', 'Sep 2023 – 2027 (expected)']);
+    assert.deepStrictEqual(eduDates, ['Sep – Dec 2026', 'Sep 2024 – 2027 (expected)', 'Sep 2023 – 2027 (expected)']);
     assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     assert.deepStrictEqual(p.errors, []);
     console.log('PASS timeline: education and experience entries, dates, PIs, ManySelves link opens its card');
@@ -211,16 +211,16 @@ const texts = async (p, sel) => p.locator(sel).allTextContents();
     await p.waitForSelector('[data-inset-map] .atlas__part');
     assert.strictEqual(await p.locator('[data-inset-note]').textContent(), 'Visited.');
     assert.strictEqual(await p.locator('[data-inset-map] .atlas__part:not(.is-visited)').count(), 0);
-    // Taiwan: 18 counties and cities on the main map. Kinmen and Matsu belong to
+    // Taiwan: 20 counties and cities on the main map. Kinmen and Matsu belong to
     // Fujian: listed there, and shaded in the two boxes beside Taiwan.
     await p.locator('.chip', { hasText: 'Taiwan' }).click();
-    await p.waitForFunction(() => document.querySelector('[data-inset-title]').textContent.startsWith('Taiwan') && document.querySelectorAll('[data-inset-list] li').length === 18);
+    await p.waitForFunction(() => document.querySelector('[data-inset-title]').textContent.startsWith('Taiwan') && document.querySelectorAll('[data-inset-list] li').length === 20);
     assert.strictEqual(await p.locator('[data-inset-map] .atlas__frame').count(), 2);
     assert.deepStrictEqual(await p.locator('[data-inset-map] .atlas__frame-label').allTextContents(), ['Matsu 马祖', 'Kinmen 金门']);
     assert.deepStrictEqual(await p.locator('[data-inset-map] .atlas__frame-note').allTextContents(), ['Fujian 福建', 'Fujian 福建']);
-    assert.strictEqual(await p.locator('[data-inset-map] .atlas__city').count(), 20);
-    assert.strictEqual(await p.locator('[data-inset-map] .atlas__part.is-visited').count(), 20);
-    assert.deepStrictEqual(await p.locator('[data-inset-map] .atlas__part:not(.is-visited) title').allTextContents(), ['云林县', '宜兰县']);
+    assert.strictEqual(await p.locator('[data-inset-map] .atlas__city').count(), 22);
+    assert.strictEqual(await p.locator('[data-inset-map] .atlas__part.is-visited').count(), 22);
+    assert.deepStrictEqual(await p.locator('[data-inset-map] .atlas__part:not(.is-visited) title').allTextContents(), []);
     assert.ok(!(await p.locator('[data-inset-list]').innerText()).includes('Kinmen'), 'Kinmen is listed under Fujian, not Taiwan');
     // Names never overlap each other, a dot or a box, and Taipei always gets its name.
     const geo = await p.locator('[data-inset-map]').evaluate(m => ({

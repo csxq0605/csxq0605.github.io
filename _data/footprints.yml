@@ -158,6 +158,8 @@ countries:
           - { id: TW-PIF, name: Pingtung }
           - { id: TW-HUA, name: Hualien }
           - { id: TW-TTT, name: Taitung }
+          - { id: TW-YUN, name: Yunlin }
+          - { id: TW-ILA, name: Yilan }
           - { id: TW-PEN, name: Penghu }
   - code: JP
     name: Japan

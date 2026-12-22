@@ -10,19 +10,20 @@ redirect_from:
 
 ## About Me {#about-me}
 
-I am **Wangjie Su**, an undergraduate at [Peking University](https://www.pku.edu.cn/) pursuing a B.S. in **Theoretical and Applied Mechanics** and a double degree in **Intelligent Science and Technology**. My current work centers on reliable AI agents that can use domain tools, preserve state, recover from failures, and complete long-horizon scientific and industrial workflows.
+I am **Wangjie Su**, an undergraduate at [Peking University](https://www.pku.edu.cn/) pursuing a B.S. in **Theoretical and Applied Mechanics** and a double degree in **Intelligent Science and Technology**. My main interests are **AI agents** and **LLM post-training**. I’m particularly interested in how agents learn from tool use, failed attempts, and feedback they can verify.
 
-I am currently studying long-horizon research autonomy: how agents can preserve executable state across interruptions, advance only through independent evidence, recover from failures, and accumulate reusable experience under explicit governance. I built [Nexgent](https://github.com/csxq0605/Nexgent), a desktop agent whose coordinator splits work across background threads and improves how it divides work from measured outcomes, and which serves as the execution substrate for this research, including monitoring long fusion simulations; I also work on combustion modeling and general-purpose agent runtimes.
+I built [Nexgent](https://github.com/csxq0605/Nexgent), a desktop agent that coordinates work across parallel threads. It learns from recurring conflicts and missed handoffs by testing one change to the team’s workflow at a time. At Peking University, I used an earlier prototype to study how computational research tasks can recover from interruptions.
 
-I am **actively seeking internship opportunities** in AI agents, agent harness and runtime infrastructure, and embodied intelligence—especially work connecting long-horizon agents with scientific workflows, multimodal perception, world models, or physical action.
+I’m **seeking internships** in AI agents and LLM post-training. I’m also interested in opportunities in robotics, embodied AI, and scientific computing.
 
 > 谁终将声震人间，必长久深自缄默；谁终将亮如闪电，必长久如云漂泊。——尼采
 
 ## Research Interest {#research-interest}
 
 - **Reliable AI Agents and Harnesses:** long-horizon memory and context, tool and knowledge integration, multi-agent orchestration, permission control, failure recovery, and evaluation.
+- **LLM Post-Training:** selecting agent trajectories for supervised fine-tuning, reinforcement learning with verifiable rewards, and evaluation on held-out tasks.
 - **Scientific Workflows:** agents that plan, execute, inspect, and reproduce simulation or experimental pipelines while keeping state and tool traces auditable.
-- **Embodied and Multimodal Agents:** grounding ReAct-style reasoning in multimodal perception, sensor streams, world models, and physical action to form perception–planning–action–feedback loops.
+- **Robotics and Embodied AI:** grounding ReAct-style reasoning in multimodal perception, sensor streams, world models, and physical action to form perception–planning–action–feedback loops.
 
 ## News {#news}
 
@@ -34,7 +35,7 @@ I am **actively seeking internship opportunities** in AI agents, agent harness a
 
 {% include home/timeline.html items=site.data.education quiet=true %}
 
-<p class="tl-note"><strong>GPA:</strong> 3.818/4.0. Full coursework is listed in my <a href="/cv/">CV</a>.</p>
+<p class="tl-note"><strong>GPA:</strong> 3.818/4.0. Selected courses include Machine Learning, Multimodal Artificial Intelligence, and Reinforcement Learning. See my <a href="/cv/">CV</a>.</p>
 
 ## Experience {#experience}
 

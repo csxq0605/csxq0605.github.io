@@ -3,6 +3,11 @@
 #   details: folded behind a toggle (Markdown); only for long entries
 #   more_label: text of that toggle (default "Full description")
 #   end: omit for an ongoing position (shown as "Present")
+- role: MBZUAI Research Experience Program (MREP) · Incoming
+  org: Mohamed bin Zayed University of Artificial Intelligence
+  start: 2027-01-01
+  end: 2027-02-01
+  summary: Prof. Zhiqiang Shen’s research group.
 - role: Independent Project Lead and Early Technical Team Member
   org: Hangzhou Yuanxi Technology
   start: 2026-06-01
@@ -11,17 +16,19 @@
 - role: Undergraduate Researcher
   org: AI + Fusion Energy Series Project, Xinao Technology Innovation Center, Peking University
   start: 2026-03-01
+  end: 2026-12-01
   people_label: PIs
   people:
     - name: Prof. Yunfeng Liang
     - name: Prof. Songfang Huang
       url: https://www.coe.pku.edu.cn/teaching/all_time/13007.html
-  summary: "Studying long-horizon research autonomy: preserving executable research state across interruptions and advancing only through independent evidence. The project develops four layers for orchestration/execution, evidence/verification, memory/evolution, and governance/collaboration; Nexgent provides the long-running substrate and can monitor long fusion simulations."
+  summary: Built a Nexgent prototype for long-running computational research. It saved task dependencies, intermediate results, and verification records so interrupted runs could resume. In an offline test, the prototype diagnosed a failure, recovered, and passed an independent check on the second attempt.
 - role: Undergraduate Researcher
   org: Combustion Laboratory, Peking University
   start: 2025-05-01
+  end: 2026-10-01
   people_label: PI
   people:
     - name: Prof. Zheng Chen
       url: https://www.coe.pku.edu.cn/teaching/all_time/7195.html
-  summary: Studying multiscale combustion processes and the complementary roles of mechanistic and data-driven models.
+  summary: Studied multiscale combustion processes and the complementary roles of mechanistic and data-driven models.
